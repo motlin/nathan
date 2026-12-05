@@ -65,6 +65,11 @@ const config: Config =
 					activeBaseRegex: "^/$",
 				},
 				{
+					to: "/portfolio",
+					label: "Portfolio",
+					position: "left",
+				},
+				{
 					href: "https://motlin.com",
 					label: "Dad's site",
 					position: "right",
