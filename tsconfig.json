@@ -1,0 +1,23 @@
+{
+	// This file is not used in compilation. It is here just for a nice editor experience.
+	// Inlined from @docusaurus/tsconfig because it sets baseUrl, which tsgolint rejects.
+	"compilerOptions":
+	{
+		"allowJs": true,
+		"esModuleInterop": true,
+		"target": "ES2022",
+		"lib": ["ES2022", "DOM"],
+		"moduleResolution": "bundler",
+		"module": "esnext",
+		"noEmit": true,
+		"skipLibCheck": true,
+		"paths":
+		{
+			"@site/*": ["./*"]
+		},
+		"jsx": "react-jsx",
+		"strictNullChecks": true
+	},
+	"include": ["src/**/*", "docusaurus.config.ts", "vite.config.ts"],
+	"exclude": [".docusaurus", "build"]
+}

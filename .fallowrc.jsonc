@@ -1,0 +1,10 @@
+{
+	"$schema": "https://raw.githubusercontent.com/fallow-rs/fallow/main/schema.json",
+	"entry": ["docusaurus.config.ts"],
+	// Installed by mise, not npm.
+	"ignoreBinaries": ["oxfmt-next-line"],
+	"rules":
+	{
+		"unused-dependencies": "error",
+	},
+}

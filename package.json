@@ -1,0 +1,60 @@
+{
+	"name": "nathan",
+	"version": "0.0.0",
+	"private": true,
+	"scripts":
+	{
+		"preinstall": "npx only-allow pnpm",
+		"docusaurus": "docusaurus",
+		"start": "docusaurus start --port 4000",
+		"build": "docusaurus build",
+		"swizzle": "docusaurus swizzle",
+		"clear": "docusaurus clear",
+		"serve": "docusaurus serve",
+		"oxlint": "vp lint . --fix",
+		"oxlint:ci": "vp lint . --format github",
+		"fmt": "oxfmt-next-line",
+		"fmt:ci": "oxfmt-next-line --check",
+		"fallow": "fallow fix --yes --no-create-config",
+		"fallow:ci": "fallow dead-code",
+		"typecheck": "tsc --noEmit",
+		"prepare": "VITE_GIT_HOOKS=0 vp config"
+	},
+	"dependencies":
+	{
+		"@docusaurus/core": "^3.10.2",
+		"@docusaurus/preset-classic": "^3.10.2",
+		"@mdx-js/react": "^3.1.1",
+		"react": "^19.3.1",
+		"react-dom": "^19.3.1"
+	},
+	"devDependencies":
+	{
+		"@docusaurus/eslint-plugin": "^3.10.2",
+		"@docusaurus/types": "^3.8.0",
+		"@types/react": "19.1.2",
+		"fallow": "^3.49.0",
+		"markdownlint-cli2": "^0.24.2",
+		"typescript": "~7.0.2",
+		"vite": "catalog:",
+		"vite-plus": "catalog:"
+	},
+	"browserslist":
+	{
+		"production": [
+			">0.5%",
+			"not dead",
+			"not op_mini all"
+		],
+		"development": [
+			"last 3 chrome version",
+			"last 3 firefox version",
+			"last 5 safari version"
+		]
+	},
+	"engines":
+	{
+		"node": ">=22.0"
+	},
+	"packageManager": "pnpm@12.26.0"
+}
