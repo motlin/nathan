@@ -20,6 +20,14 @@ dev *args: install
 serve: build
     pnpm run serve --port 4000
 
+# Build and serve build/ on miniflare, the way Cloudflare serves it
+worker *args: build
+    wrangler dev {{ args }}
+
+# Deploy build/ to nathan.motlin.com
+deploy: build
+    pnpm run deploy
+
 # `pnpm run clear`
 clear: install
     pnpm run clear

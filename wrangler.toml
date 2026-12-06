@@ -1,0 +1,16 @@
+# The Docusaurus build as static assets on a Worker, with no Worker script.
+#
+#   just worker   builds and serves build/ on miniflare
+#   just deploy   deploys to nathan.motlin.com
+#
+# The custom domain is a flag on `wrangler deploy` (see the deploy recipe and .github/workflows/deploy.yml)
+# rather than a route here, the same way capybara does it.
+name = "nathan"
+compatibility_date = "2026-11-01"
+
+[assets]
+directory = "build"
+# Docusaurus builds with trailingSlash: false, so /portfolio is portfolio.html. The default html_handling,
+# auto-trailing-slash, serves it at /portfolio with a 200 and redirects /portfolio.html and /portfolio/ there.
+# Paths with no matching file get build/404.html with a 404 status.
+not_found_handling = "404-page"

@@ -12,9 +12,6 @@ const config: Config =
 	url: "https://nathan.motlin.com",
 	baseUrl: "/",
 
-	organizationName: "motlin",
-	projectName: "nathan",
-	deploymentBranch: "gh-pages",
 	trailingSlash: false,
 
 	onBrokenLinks: "throw",
