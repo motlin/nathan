@@ -1,0 +1,52 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "daily"
+      time: "07:00"
+      timezone: "America/New_York"
+    open-pull-requests-limit: 25
+    cooldown:
+      default-days: 7
+    labels:
+      - "dependencies"
+    ignore:
+      # Renovate's "vite-plus monorepo" group owns vite-plus so its vite alias moves with it.
+      - dependency-name: "vite-plus"
+      - dependency-name: "typescript"
+        versions: ["5.9.x"]
+    # Only group dependencies that must move in lockstep. typescript was a
+    # single-package group, so it gets its own PR either way -- dropped so a
+    # breaking bump is labelled by name rather than hidden behind a group.
+    groups:
+      docusaurus:
+        patterns:
+          - "@docusaurus/*"
+      vite-ecosystem:
+        patterns:
+          - "vite"
+          - "@vitejs/*"
+      react-ecosystem:
+        patterns:
+          - "react"
+          - "react-dom"
+          - "@types/react*"
+    commit-message:
+      prefix: "dependabot"
+      include: "scope"
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "daily"
+      time: "07:00"
+      timezone: "America/New_York"
+    open-pull-requests-limit: 25
+    cooldown:
+      default-days: 7
+    labels:
+      - "dependencies"
+    commit-message:
+      prefix: "dependabot"
+      include: "scope"
