@@ -10,7 +10,6 @@ export default function Portfolio()
 		<Layout title="Portfolio" description="Games Nathan made with his dad">
 			<main className="container margin-vert--lg">
 				<Heading as="h1">Portfolio</Heading>
-				<p className="text--lg margin-bottom--lg">Games I made with my dad.</p>
 
 				{projectSections.map((section) => (
 					<ProjectSection key={section.id} section={section} />

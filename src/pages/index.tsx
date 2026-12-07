@@ -19,7 +19,6 @@ export default function Home()
 		<Layout title="Nathan's Games" description="Games Nathan made with his dad">
 			<main className="container margin-vert--lg">
 				<Heading as="h1">🎮 Nathan's Games</Heading>
-				<p className="text--lg margin-bottom--lg">Games I made with my dad.</p>
 
 				<PageCards pages={games} buttonLabel="Play" />
 			</main>
