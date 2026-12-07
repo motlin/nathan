@@ -10,7 +10,7 @@ compatibility_date = "2026-11-01"
 
 [assets]
 directory = "build"
-# Docusaurus builds with trailingSlash: false, so /portfolio is portfolio.html. The default html_handling,
-# auto-trailing-slash, serves it at /portfolio with a 200 and redirects /portfolio.html and /portfolio/ there.
+# Docusaurus builds with trailingSlash: false, so each page builds to a .html file. The default html_handling,
+# auto-trailing-slash, serves each page at its bare path with a 200 and redirects the .html and trailing-slash forms there.
 # Paths with no matching file get build/404.html with a 404 status.
 not_found_handling = "404-page"
