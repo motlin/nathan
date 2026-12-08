@@ -63,7 +63,7 @@ const config: Config =
 				},
 				{
 					href: "https://motlin.com",
-					label: "Dad's site",
+					label: "motlin.com",
 					position: "right",
 				},
 			],
