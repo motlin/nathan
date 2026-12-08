@@ -16,7 +16,7 @@ const games: PageItem[] = [
 export default function Home()
 {
 	return (
-		<Layout title="Nathan's Games" description="Games Nathan made with his dad">
+		<Layout title="Nathan's Games" description="Games Nathan made">
 			<main className="container margin-vert--lg">
 				<Heading as="h1">🎮 Nathan's Games</Heading>
 

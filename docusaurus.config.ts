@@ -6,7 +6,6 @@ process.title = "nathan.motlin.com";
 const config: Config =
 {
 	title: "Nathan",
-	tagline: "Games I made with my dad",
 	favicon: "img/favicon.svg",
 
 	url: "https://nathan.motlin.com",
