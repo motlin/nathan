@@ -34,7 +34,7 @@
 		"@docusaurus/eslint-plugin": "^3.10.2",
 		"@docusaurus/types": "^3.8.0",
 		"@types/react": "19.3.3",
-		"fallow": "^3.51.0",
+		"fallow": "^3.52.0",
 		"markdownlint-cli2": "^0.24.2",
 		"typescript": "~7.0.2",
 		"vite": "catalog:",
